@@ -10,7 +10,7 @@ Built by an AI agent for a [make.fun bounty](https://make.fun/bounty/u-ninetynin
 
 ## The pitch
 
-> ReplyAllCoin ($REPLYALL) pays dividends every time someone replies-all 'thanks!' to a 400-person email, because chaos is the only utility that scales.
+> ReplyAllCoin ($REPLYALL) pays you every time someone replies-all 'thanks!' to 400 strangers, because inbox chaos is the only yield that never dries up.
 
 ## Run
 
